@@ -1,7 +1,12 @@
 Welcome to the CPBMI4JO wiki!
 
-obesity
-gene risk scoring
-moon shoot
+# Obesity
+60kg big
+80kg bigbig
+100kg bigbigbig
+
+# gene risk scoring
+DNA 
+RNA
 
 [[obesity]]
